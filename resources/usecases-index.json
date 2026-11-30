@@ -1960,5 +1960,14 @@
     "sourceRepo": "HKUDS/CLI-Anything",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "title": "每日新职位清单",
+    "desc": "每天早上收到 5 个最匹配的新职位",
+    "category": "日常生活",
+    "localPath": "usecases/everyday/daily-job-brief.md",
+    "sourceRepo": "worklittle/jobs-mcp",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://github.com/worklittle/jobs-mcp#openclaw"
   }
 ]
