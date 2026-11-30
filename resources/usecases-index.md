@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **218** 个中文案例与实验方案。
+当前共收录 **219** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -131,7 +131,7 @@
 | [Polymarket 自动驾驶（模拟盘）](../usecases/finance/polymarket-autopilot.md) | 在预测市场上进行自动化模拟交易，带有回测、策略分析和每日绩效报告。 |
 | [A 股每日行情监控](../usecases/finance/02-a-share-market-monitor.md) | 自动整理 A 股行情、板块轮动和自选股变化。 |
 
-## 日常生活 (33)
+## 日常生活 (34)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -168,6 +168,7 @@
 | [习惯追踪与督促教练（Habit Tracker & Accountability Coach）](../usecases/everyday/habit-tracker-accountability-coach.md) | 主动发起每日打卡并跟踪 streak，帮助稳定养成习惯。 |
 | [电话外呼提醒（Phone Call Notifications）](../usecases/everyday/phone-call-notifications.md) | 在真正重要的时候由 OpenClaw 主动给你打电话，减少关键通知遗漏。 |
 | [家庭 PM 周报](../usecases/everyday/family-pm-weekly-roundup.md) | 收集家庭话题、补做研究，并在固定时间发送一份集中周报。 |
+| [每日新职位清单](../usecases/everyday/daily-job-brief.md) | 每天早上收到 5 个最匹配的新职位 |
 
 ## 内容转换 (18)
 
