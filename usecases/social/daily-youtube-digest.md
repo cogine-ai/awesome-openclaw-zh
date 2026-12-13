@@ -13,6 +13,7 @@
 | 类型 | Skill | 用途 | 来源 |
 |---|---|---|---|
 | 外部（需安装） | `youtube-full` | 拉取频道最新视频与转录 | [clawhub.ai/therohitdas/youtube-full](https://clawhub.ai/therohitdas/youtube-full) |
+| 外部（需安装） | `youtube-transcript` | 获取视频字幕（可带时间戳，支持视频已有的各种字幕语言），搜索 YouTube，查看频道与播放列表中的视频；需 GetYouTubeTranscript API Key，按次计费 | [clawhub.ai/tubeagentkit/youtube-transcript](https://clawhub.ai/tubeagentkit/skills/youtube-transcript) · [官方说明](https://getyoutubetranscript.com/skills) |
 
 ## 快速体验版（先跑一轮）
 
