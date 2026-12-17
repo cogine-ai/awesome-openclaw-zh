@@ -1969,5 +1969,14 @@
     "sourceRepo": "worklittle/jobs-mcp",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/worklittle/jobs-mcp#openclaw"
+  },
+  {
+    "title": "WHO亚太标准体质评估与多语言医学查询",
+    "desc": "免密钥接入Health Vietnam只读MCP，按WHO亚太切点评估BMI/TDEE及常见指标并附循证链接。",
+    "category": "日常生活",
+    "localPath": "usecases/everyday/asia-pacific-health-mcp-check.md",
+    "sourceRepo": "healthvietnam/healthvietnam.com",
+    "sourcePath": "mcp/README.md",
+    "sourceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
   }
 ]
