@@ -1978,5 +1978,14 @@
     "sourceRepo": "healthvietnam/healthvietnam.com",
     "sourcePath": "mcp/README.md",
     "sourceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
+  },
+  {
+    "title": "做视频前先比价：免密钥 MCP 查模型价格",
+    "desc": "免密钥接入MartLLM只读MCP，生成前逐个报价视频模型，拿到价格、上限和改好的请求，不扣费。",
+    "category": "创意与构建",
+    "localPath": "usecases/creative/video-model-price-check-mcp.md",
+    "sourceRepo": "AL-Global-Org/martllm",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://martllm.com/docs/mcp"
   }
 ]

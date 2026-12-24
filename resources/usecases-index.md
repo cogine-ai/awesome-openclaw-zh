@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **220** 个中文案例与实验方案。
+当前共收录 **221** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -20,7 +20,7 @@
 | [小红书内容自动化](../usecases/social/08-xiaohongshu-content-automation.md) | 辅助完成小红书选题、文案、封面和排期发布。 |
 | [B站观众提问变选题简报：找到下一期的切入点](../usecases/social/bilibili-audience-to-topic-brief.md) | 归类 B 站观众的具体提问，整理下一期内容的选题、角度与演示思路。 |
 
-## 创意与构建 (22)
+## 创意与构建 (23)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -46,6 +46,7 @@
 | [更新日志变成30秒发布片：保留可修改工程](../usecases/creative/changelog-to-release-video.md) | 把三条更新做成横竖版30秒MP4，换一份输入即可制作下一个版本。 |
 | [给新品开一场模拟用户大会](../usecases/creative/simulated-product-townhall.md) | 从五种角色的目标出发，比较两种产品介绍，整理用户可能提出的问题与后续需求。 |
 | [让龙虾做能打印的桌牌、贴纸与折页](../usecases/creative/printable-event-kit.md) | 把活动名称、姓名和步骤做成可编辑SVG与三页打印PDF。 |
+| [做视频前先比价：免密钥 MCP 查模型价格](../usecases/creative/video-model-price-check-mcp.md) | 免密钥接入MartLLM只读MCP，生成前逐个报价视频模型，拿到价格、上限和改好的请求，不扣费。 |
 
 ## 基础设施与 DevOps (13)
 
