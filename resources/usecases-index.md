@@ -1,12 +1,12 @@
 # 用例总览
 
-当前共收录 **221** 个中文案例与实验方案。
+当前共收录 **222** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
 按分类浏览：
 
-## 社交媒体 (9)
+## 社交媒体 (10)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -19,6 +19,7 @@
 | [X / Twitter 自动化运营](../usecases/social/07-x-twitter-automation-ops.md) | 用 OpenClaw 统一完成发帖、回复、监控、抽奖和数据抽取，把 X/Twitter 运营动作收回到聊天里。 |
 | [小红书内容自动化](../usecases/social/08-xiaohongshu-content-automation.md) | 辅助完成小红书选题、文案、封面和排期发布。 |
 | [B站观众提问变选题简报：找到下一期的切入点](../usecases/social/bilibili-audience-to-topic-brief.md) | 归类 B 站观众的具体提问，整理下一期内容的选题、角度与演示思路。 |
+| [免平台 API Key 一键预检并分发 11 个海外社媒平台](../usecases/social/cross-platform-social-mcp-publish.md) | 通过本地 PostTab MCP 复用本机浏览器标签页，先做规则预检再差异化生成多平台草稿或发布，无需社媒 API Key。 |
 
 ## 创意与构建 (23)
 

@@ -1987,5 +1987,14 @@
     "sourceRepo": "AL-Global-Org/martllm",
     "sourcePath": "README.md",
     "sourceUrl": "https://martllm.com/docs/mcp"
+  },
+  {
+    "title": "免平台 API Key 一键预检并分发 11 个海外社媒平台",
+    "desc": "通过本地 PostTab MCP 复用本机浏览器标签页，先做规则预检再差异化生成多平台草稿或发布，无需社媒 API Key。",
+    "category": "社交媒体",
+    "localPath": "usecases/social/cross-platform-social-mcp-publish.md",
+    "sourceRepo": "posttab/posttab-mcp",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://github.com/posttab/posttab-mcp"
   }
 ]
