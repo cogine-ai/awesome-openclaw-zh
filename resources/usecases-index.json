@@ -1996,5 +1996,14 @@
     "sourceRepo": "posttab/posttab-mcp",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/posttab/posttab-mcp"
+  },
+  {
+    "title": "零上传离线检测 PDF 涂黑漏字与隐藏元数据",
+    "desc": "通过零依赖 MIT 本地 Sophon MCP（audit_pdf_bytes_locally）在外发或 RAG 入库前离线扫描 PDF，识别黑框下残留文本、隐藏元数据与增量保存历史，无需 API Key。",
+    "category": "安全监控",
+    "localPath": "usecases/security/offline-pdf-redaction-leak-audit-mcp.md",
+    "sourceRepo": "Sophon-LLC/sophon-mcp",
+    "sourcePath": "skills/pdf-redaction-audit/SKILL.md",
+    "sourceUrl": "https://github.com/Sophon-LLC/sophon-mcp"
   }
 ]

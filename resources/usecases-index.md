@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **222** 个中文案例与实验方案。
+当前共收录 **223** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -255,7 +255,7 @@
 | [X 个人资料抓取器](../usecases/data/08-x-profile-scraper.md) | 社交媒体数据收集 |
 | [大规模 X 数据研究管线（4M 帖文）](../usecases/data/05-large-scale-x-research-pipeline.md) | 在大样本社媒数据中提炼主题信号，支撑研究与选题决策。 |
 
-## 安全监控 (16)
+## 安全监控 (17)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -275,6 +275,7 @@
 | [Git 历史清理器](../usecases/security/33-git-history-cleaner.md) | 从历史中删除机密 |
 | [SSH 密钥扫描器](../usecases/security/09-ssh-key-scanner.md) | 查找暴露的 SSH 密钥 |
 | [Agent 隔离身份启动（独立账号边界）](../usecases/security/01-agent-isolated-identity-bootstrap.md) | 先建立专用账号边界，再开放执行权限，降低主账号风险。 |
+| [零上传离线检测 PDF 涂黑漏字与隐藏元数据](../usecases/security/offline-pdf-redaction-leak-audit-mcp.md) | 通过零依赖 MIT 本地 Sophon MCP（audit_pdf_bytes_locally）在外发或 RAG 入库前离线扫描 PDF，识别黑框下残留文本、隐藏元数据与增量保存历史，无需 API Key。 |
 
 ## 工具开发 (12)
 
