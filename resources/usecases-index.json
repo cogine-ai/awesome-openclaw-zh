@@ -1996,5 +1996,14 @@
     "sourceRepo": "posttab/posttab-mcp",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/posttab/posttab-mcp"
+  },
+  {
+    "title": "多编码助手 MCP 协同房间与 OpenClaw 被 @ 唤醒",
+    "desc": "通过 openclaw-agentchat 原生插件或 agentschat-mcp 把 OpenClaw 与 Claude Code、Codex、Cursor 等串入同一持久化房间，仅响应 @mention 协作并汇总人工确认。",
+    "category": "工具开发",
+    "localPath": "usecases/tools/agentschat-multi-agent-mcp-room.md",
+    "sourceRepo": "swswordholy-tech/AgentsChat",
+    "sourcePath": "mcp-plugin/skills/harnesses/openclaw.md",
+    "sourceUrl": "https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/harnesses/openclaw.md"
   }
 ]
