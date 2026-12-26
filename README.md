@@ -18,7 +18,7 @@
 
 - 部署与配置：Mac、Windows、Linux VPS、多 Agent
 - 渠道接入：飞书、钉钉、企业微信、QQ（持续补充）
-- 使用场景：222 个来源可追溯的案例、工作流与原创实验
+- 使用场景：223 个来源可追溯的案例、工作流与原创实验
 
 ## 最近更新：2026 年 11 月
 
@@ -50,7 +50,7 @@
 
 1. [部署后 5 分钟快速体验](./quickstart/00-5min-quickstart.md)
 2. [7 天上手路径](./quickstart/01-7day-path.md)
-3. [按分类找案例（222 个）](./resources/usecases-index.md)
+3. [按分类找案例（223 个）](./resources/usecases-index.md)
 
 ### 推荐部署入口
 
@@ -80,7 +80,7 @@
 
 ## 分类导航
 
-- [全量用例索引（222）](./resources/usecases-index.md)
+- [全量用例索引（223）](./resources/usecases-index.md)
 - [社交媒体（10）](./usecases/social)
 - [创意与构建（23）](./usecases/creative)
 - [基础设施与 DevOps（13）](./usecases/devops)
@@ -93,7 +93,7 @@
 - [夜间自动化（16）](./usecases/automation)
 - [数据分析（16）](./usecases/data)
 - [安全监控（16）](./usecases/security)
-- [工具开发（12）](./usecases/tools)
+- [工具开发（13）](./usecases/tools)
 
 ## 部署与运行建议
 

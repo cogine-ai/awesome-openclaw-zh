@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **222** 个中文案例与实验方案。
+当前共收录 **223** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -276,7 +276,7 @@
 | [SSH 密钥扫描器](../usecases/security/09-ssh-key-scanner.md) | 查找暴露的 SSH 密钥 |
 | [Agent 隔离身份启动（独立账号边界）](../usecases/security/01-agent-isolated-identity-bootstrap.md) | 先建立专用账号边界，再开放执行权限，降低主账号风险。 |
 
-## 工具开发 (12)
+## 工具开发 (13)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -292,3 +292,4 @@
 | [MCP Apps 交互工作台：在聊天旁查看、选择与编辑](../usecases/tools/mcp-apps-interactive-chat-workbench.md) | 开启标准 MCP Apps 视图，并在服务声明支持时把选中资源或文件操作接回当前会话。 |
 | [把成功任务变成 Skill：审阅提案后再复用](../usecases/tools/skill-workshop-learn-from-success.md) | 用 /learn 提炼素材包检查方法，审阅并应用提案，再换一组输入验证复用。 |
 | [让 Agent 举起教学卡：人来选择，桌面回传答案](../usecases/tools/interactive-desktop-coach.md) | 把操作说明拆成三张桌面教学卡，引导读者看成果、选路线、准备输入。 |
+| [多编码助手 MCP 协同房间与 OpenClaw 被 @ 唤醒](../usecases/tools/agentschat-multi-agent-mcp-room.md) | 通过 openclaw-agentchat 原生插件或 agentschat-mcp 把 OpenClaw 与 Claude Code、Codex、Cursor 等串入同一持久化房间，仅响应 @mention 协作并汇总人工确认。 |
