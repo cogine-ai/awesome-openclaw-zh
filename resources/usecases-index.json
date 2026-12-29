@@ -2005,5 +2005,14 @@
     "sourceRepo": "swswordholy-tech/AgentsChat",
     "sourcePath": "mcp-plugin/skills/harnesses/openclaw.md",
     "sourceUrl": "https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/harnesses/openclaw.md"
+  },
+  {
+    "title": "用远程 MCP 在对话助手里快速规划 60fps 动效视频分镜",
+    "desc": "通过零鉴权 Streamable HTTP 远程 MCP 服务端（https://mcp.nene.video/mcp）在对话助手中生成 60fps 动效视频分镜与预览草稿，附可复制提示词与检查标准。",
+    "category": "工具开发",
+    "localPath": "usecases/tools/nene-video-mcp-motion-graphics.md",
+    "sourceRepo": "tengbot/nene-video-mcp",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://github.com/tengbot/nene-video-mcp/blob/main/README.md"
   }
 ]

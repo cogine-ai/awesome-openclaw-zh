@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **223** 个中文案例与实验方案。
+当前共收录 **224** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -276,7 +276,7 @@
 | [SSH 密钥扫描器](../usecases/security/09-ssh-key-scanner.md) | 查找暴露的 SSH 密钥 |
 | [Agent 隔离身份启动（独立账号边界）](../usecases/security/01-agent-isolated-identity-bootstrap.md) | 先建立专用账号边界，再开放执行权限，降低主账号风险。 |
 
-## 工具开发 (13)
+## 工具开发 (14)
 
 | 用例 | 能干什么 |
 |---|---|
@@ -293,3 +293,4 @@
 | [把成功任务变成 Skill：审阅提案后再复用](../usecases/tools/skill-workshop-learn-from-success.md) | 用 /learn 提炼素材包检查方法，审阅并应用提案，再换一组输入验证复用。 |
 | [让 Agent 举起教学卡：人来选择，桌面回传答案](../usecases/tools/interactive-desktop-coach.md) | 把操作说明拆成三张桌面教学卡，引导读者看成果、选路线、准备输入。 |
 | [多编码助手 MCP 协同房间与 OpenClaw 被 @ 唤醒](../usecases/tools/agentschat-multi-agent-mcp-room.md) | 通过 openclaw-agentchat 原生插件或 agentschat-mcp 把 OpenClaw 与 Claude Code、Codex、Cursor 等串入同一持久化房间，仅响应 @mention 协作并汇总人工确认。 |
+| [用远程 MCP 在对话助手里快速规划 60fps 动效视频分镜](../usecases/tools/nene-video-mcp-motion-graphics.md) | 通过零鉴权 Streamable HTTP 远程 MCP 服务端（https://mcp.nene.video/mcp）在对话助手中生成 60fps 动效视频分镜与预览草稿，附可复制提示词与检查标准。 |
