@@ -2014,5 +2014,14 @@
     "sourceRepo": "tengbot/nene-video-mcp",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/tengbot/nene-video-mcp/blob/main/README.md"
+  },
+  {
+    "title": "用远程 MCP 把个人微信接入 OpenClaw：群聊早报与未读消息分拣",
+    "desc": "通过 Streamable HTTP + OAuth 2.1 远程 MCP（https://chatapi.site/mcp）将个人微信接入 OpenClaw，支持 40 个标准工具完成未读群聊早报摘要、联系人查询与人工确认后回复。",
+    "category": "生产力",
+    "localPath": "usecases/productivity/chatapi-wechat-personal-mcp.md",
+    "sourceRepo": "chatapi-site/wechat-mcp",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://github.com/chatapi-site/wechat-mcp/blob/main/README.md"
   }
 ]
