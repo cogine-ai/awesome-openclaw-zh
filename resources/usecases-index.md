@@ -105,7 +105,7 @@
 | [电商多 Agent 运营助手](../usecases/productivity/14-ecommerce-multi-agent-ops.md) | 用多个 Agent 分别处理销售、库存、客服和商品分析。 |
 | [让 Agent 进入会议：实时听、答与留下纪要](../usecases/productivity/live-meeting-agent-participant.md) | 使用会议插件从只观察字幕逐步到实时语音参加，并区分入会、可听性与纪要验证。 |
 | [让龙虾采访你：把一次经验做成可修订卡片](../usecases/productivity/experience-interview-record-card.md) | 用事实输入创建经验卡v1，再通过明确标记的编辑修订生成v2，保留版本和可复现脚本。 |
-| [用远程 MCP 把个人微信接入 OpenClaw：群聊早报与未读消息分拣](../usecases/productivity/chatapi-wechat-personal-mcp.md) | 通过 Streamable HTTP + OAuth 2.1 远程 MCP 接入个人微信，自动汇总未读群聊早报并在人工确认后回复。 |
+| [用远程 MCP 把个人微信接入 OpenClaw：群聊早报与未读消息分拣](../usecases/productivity/chatapi-wechat-personal-mcp.md) | 通过 Streamable HTTP + OAuth 2.1 远程 MCP（https://chatapi.site/mcp）将个人微信接入 OpenClaw，支持 40 个标准工具完成未读群聊早报摘要、联系人查询与人工确认后回复。 |
 
 ## 研究与学习 (15)
 

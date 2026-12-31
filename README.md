@@ -80,11 +80,11 @@
 
 ## 分类导航
 
-- [全量用例索引（224）](./resources/usecases-index.md)
+- [全量用例索引（225）](./resources/usecases-index.md)
 - [社交媒体（10）](./usecases/social)
 - [创意与构建（23）](./usecases/creative)
 - [基础设施与 DevOps（13）](./usecases/devops)
-- [生产力（34）](./usecases/productivity)
+- [生产力（35）](./usecases/productivity)
 - [研究与学习（15）](./usecases/research)
 - [金融与交易（2）](./usecases/finance)
 - [日常生活（35）](./usecases/everyday)
