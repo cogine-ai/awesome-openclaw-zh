@@ -2014,5 +2014,14 @@
     "sourceRepo": "tengbot/nene-video-mcp",
     "sourcePath": "README.md",
     "sourceUrl": "https://github.com/tengbot/nene-video-mcp/blob/main/README.md"
+  },
+  {
+    "title": "中国场外基金只读持仓体检与 7 天惩罚费排雷",
+    "desc": "使用同花顺官方开源 ThsFund-Skill 在纯只读模式下盘点场外基金真实持仓、标出未满 7 天 1.5% 赎回费雷区与集中度风险。",
+    "category": "金融与交易",
+    "localPath": "usecases/finance/otc-fund-portfolio-check.md",
+    "sourceRepo": "Hithink-Tech-Org/ThsFund-Skill",
+    "sourcePath": "README.md",
+    "sourceUrl": "https://github.com/Hithink-Tech-Org/ThsFund-Skill"
   }
 ]

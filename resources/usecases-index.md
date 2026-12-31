@@ -1,6 +1,6 @@
 # 用例总览
 
-当前共收录 **224** 个中文案例与实验方案。
+当前共收录 **225** 个中文案例与实验方案。
 
 [龙虾造物工坊：六个新玩法](./08-autumn-makers.md) · [六个新玩法与实验](./07-new-playbooks-lab.md) · [本期可复刻成果](./06-reproducible-showcase.md) · [在线搜索](https://www.opcboost.com/usecases/)
 
@@ -126,12 +126,13 @@
 | [新玩法雷达：从 GitHub 信号到周末复刻实验](../usecases/research/github-growth-to-remix-lab.md) | 区分累计 Star 与增长证据，选一个低门槛新玩法，留下可分享的最小二创产物。 |
 | [三份资料变学习包：测验、闪卡与音频接入](../usecases/research/sources-to-learning-kit.md) | 把同一组资料做成10道带依据的测验、12张闪卡和音频导读，适合复习课程、产品知识与团队资料。 |
 
-## 金融与交易 (2)
+## 金融与交易 (3)
 
 | 用例 | 能干什么 |
 |---|---|
 | [Polymarket 自动驾驶（模拟盘）](../usecases/finance/polymarket-autopilot.md) | 在预测市场上进行自动化模拟交易，带有回测、策略分析和每日绩效报告。 |
 | [A 股每日行情监控](../usecases/finance/02-a-share-market-monitor.md) | 自动整理 A 股行情、板块轮动和自选股变化。 |
+| [中国场外基金只读持仓体检与 7 天惩罚费排雷](../usecases/finance/otc-fund-portfolio-check.md) | 使用同花顺官方开源 ThsFund-Skill 在纯只读模式下盘点场外基金真实持仓、标出未满 7 天 1.5% 赎回费雷区与集中度风险。 |
 
 ## 日常生活 (35)
 
